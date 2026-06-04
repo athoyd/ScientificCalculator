@@ -1,0 +1,6 @@
+*.class
+*.ctxt
+package.bluej
+bin/
+out/
+lib/
